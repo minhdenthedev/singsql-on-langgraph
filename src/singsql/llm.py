@@ -1,10 +1,6 @@
 from langchain_openai import ChatOpenAI
 import os
-from dotenv import load_dotenv
 from pydantic import SecretStr
-
-load_dotenv()
-
 
 def get_default_model(
     temperature: float = 0.0, top_p: float = 0.1,

@@ -1,0 +1,7 @@
+model:
+  provider: openai
+  base_url: https://abc/v1
+  name: abc/xyz
+  api_key: sk-abcxyz
+  temperature: 0
+  enable_thinking: false

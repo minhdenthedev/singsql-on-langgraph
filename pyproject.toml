@@ -7,7 +7,11 @@ authors = [
     { name = "minhdenthedev", email = "hminh100304@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "langchain>=1.4.7",
+    "langchain-openai>=1.7.3",
+    "pyyaml>=6.0.3",
+]
 
 [project.scripts]
 singsql = "singsql:main"

@@ -1,2 +1,9 @@
+from singsql.cli import parser, process
+
+
 def main() -> None:
-    print("Hello from singsql!")
+    args = parser.parse_args()
+    process(args)
+
+if __name__ == '__main__':
+    main()
